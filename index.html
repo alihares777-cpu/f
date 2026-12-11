@@ -1,0 +1,465 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Open Horizon University</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    color: #173448;
+}
+
+header {
+    background: #10394c;
+    color: white;
+    padding: 10px 5%;
+    font-size: 13px;
+}
+
+nav {
+    background: white;
+    padding: 20px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    box-shadow: 0 3px 15px #00000012;
+}
+
+.logo {
+    font-size: 19px;
+    font-weight: bold;
+}
+
+.logo small {
+    display: block;
+    font-size: 11px;
+    color: #777;
+    letter-spacing: 2px;
+}
+
+button, .btn {
+    display: inline-block;
+    padding: 13px 25px;
+    border: none;
+    border-radius: 4px;
+    background: #007e86;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.hero {
+    min-height: 420px;
+    padding: 80px 7%;
+    background: linear-gradient(120deg, #092b3b, #007e86);
+    color: white;
+}
+
+.hero h1 {
+    font-size: clamp(35px, 6vw, 65px);
+    max-width: 750px;
+    margin: 15px 0;
+}
+
+.hero p {
+    color: #d9e8ed;
+    line-height: 1.8;
+}
+
+.hero .btn {
+    background: #e7b64b;
+    color: #10394c;
+}
+
+.section {
+    padding: 45px 6%;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-top: 4px solid #007e86;
+    border-radius: 5px;
+    box-shadow: 0 5px 20px #00000008;
+}
+
+.card p {
+    color: #687881;
+    line-height: 1.6;
+}
+
+.screen {
+    display: none;
+    min-height: 100vh;
+    padding: 60px 20px;
+    background: linear-gradient(135deg, #10394c, #007e86);
+}
+
+.screen:target {
+    display: block;
+}
+
+body:has(.screen:target) #home {
+    display: none;
+}
+
+.panel {
+    background: white;
+    width: 100%;
+    max-width: 420px;
+    margin: auto;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 20px 50px #00000030;
+}
+
+.panel h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin: 15px 0 8px;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ccd5da;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.panel button, .panel .btn {
+    width: 100%;
+    text-align: center;
+    margin-top: 15px;
+}
+
+.back {
+    color: #007e86;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.error {
+    color: #d00000;
+    font-size: 13px;
+}
+
+.profile {
+    text-align: center;
+}
+
+.avatar {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    margin: 20px auto;
+    background: #e9eeee;
+}
+
+.details {
+    background: #f3f6f7;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 20px;
+    line-height: 1.8;
+}
+
+.direct {
+    display: block;
+    margin-top: 20px;
+    text-align: center;
+    color: #007e86;
+}
+
+footer {
+    padding: 35px 20px;
+    background: #092b3b;
+    color: white;
+    text-align: center;
+    font-size: 13px;
+}
+
+.demo {
+    color: #888;
+    font-size: 11px;
+    text-align: center;
+    margin-top: 25px;
+}
+</style>
+</head>
+
+<body>
+
+<div id="home">
+
+<header>
+    Lebanon | Higher Education | University Demo
+</header>
+
+<nav>
+    <div class="logo">
+        OPEN HORIZON
+        <small>UNIVERSITY</small>
+    </div>
+
+    <a href="#login" class="btn">LOGIN</a>
+</nav>
+
+<section class="hero">
+    <p>WELCOME TO OPEN HORIZON UNIVERSITY</p>
+
+    <h1>Shape Your Future.<br>Discover Your Potential.</h1>
+
+    <p>Quality education. Flexible learning.
+    A world of opportunities.</p>
+
+    <a href="#login" class="btn">STUDENT PORTAL</a>
+</section>
+
+<section class="section">
+
+    <h2>Academic Faculties</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Business Administration</h3>
+            <p>Management, accounting, marketing and finance.</p>
+        </div>
+
+        <div class="card">
+            <h3>Computer Science</h3>
+            <p>Information technology, programming and cybersecurity.</p>
+        </div>
+
+        <div class="card">
+            <h3>Education</h3>
+            <p>Academic development and modern teaching methods.</p>
+        </div>
+
+        <div class="card">
+            <h3>English Language</h3>
+            <p>Language, literature and communication.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="section">
+
+    <h2>Student Services</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Student Portal</h3>
+            <p>Access your personal student account.</p>
+            <a href="#login" class="btn">LOGIN</a>
+        </div>
+
+        <div class="card">
+            <h3>Online Learning</h3>
+            <p>Discover our digital learning environment.</p>
+        </div>
+
+        <div class="card">
+            <h3>Admissions</h3>
+            <p>Explore available academic programs.</p>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    © 2026 Open Horizon University
+    <br><br>
+    Independent fictional university demonstration.
+</footer>
+
+</div>
+
+<!-- LOGIN PAGE -->
+
+<section id="login" class="screen">
+
+    <div class="panel">
+
+        <a href="#home" class="back">
+            ← Back to university
+        </a>
+
+        <h2>Student Login</h2>
+
+        <form id="loginForm">
+
+            <label>Username</label>
+
+            <input
+                id="username"
+                type="text"
+                value="fadita7le"
+                autocapitalize="none"
+                required
+            >
+
+            <label>Password</label>
+
+            <input
+                id="password"
+                type="password"
+                value="fadihmar"
+                required
+            >
+
+            <p id="error" class="error"></p>
+
+            <button type="submit">
+                LOGIN
+            </button>
+
+        </form>
+
+        <a href="#account" class="direct">
+            Open demo account directly
+        </a>
+
+        <p class="demo">DEMONSTRATION ACCOUNT</p>
+
+    </div>
+
+</section>
+
+<!-- STUDENT ACCOUNT -->
+
+<section id="account" class="screen">
+
+    <div class="panel profile">
+
+        <h2>Student Profile</h2>
+
+        <!-- Donkey illustration -->
+
+        <svg class="avatar" viewBox="0 0 200 200">
+
+            <circle cx="100" cy="100" r="100" fill="#e9eeee"/>
+
+            <ellipse cx="66" cy="48" rx="15" ry="42"
+            transform="rotate(-15 66 48)" fill="#969696"/>
+
+            <ellipse cx="134" cy="48" rx="15" ry="42"
+            transform="rotate(15 134 48)" fill="#969696"/>
+
+            <ellipse cx="66" cy="45" rx="7" ry="29"
+            transform="rotate(-15 66 45)" fill="#d8b7ae"/>
+
+            <ellipse cx="134" cy="45" rx="7" ry="29"
+            transform="rotate(15 134 45)" fill="#d8b7ae"/>
+
+            <ellipse cx="100" cy="114" rx="48" ry="65"
+            fill="#969696"/>
+
+            <path d="M80 61 L88 40 L100 54 L114 40 L120 65"
+            fill="#444"/>
+
+            <circle cx="79" cy="97" r="8" fill="#222"/>
+            <circle cx="121" cy="97" r="8" fill="#222"/>
+
+            <circle cx="81" cy="94" r="2" fill="white"/>
+            <circle cx="123" cy="94" r="2" fill="white"/>
+
+            <ellipse cx="100" cy="143" rx="36" ry="31"
+            fill="#e2d5ca"/>
+
+            <ellipse cx="85" cy="138" rx="5" ry="4" fill="#666"/>
+            <ellipse cx="115" cy="138" rx="5" ry="4" fill="#666"/>
+
+            <path d="M84 155 Q100 169 116 155"
+            fill="none" stroke="#555" stroke-width="3"/>
+
+        </svg>
+
+        <h2>fadita7le</h2>
+
+        <p>Welcome to your student account.</p>
+
+        <div class="details">
+            <strong>Student Dashboard</strong>
+            <br>
+            Account: Demo Student
+            <br>
+            Status: Active
+        </div>
+
+        <a href="#login" class="btn">LOGOUT</a>
+
+        <a href="#home" class="direct">
+            Back to university
+        </a>
+
+        <p class="demo">FICTIONAL STUDENT PROFILE</p>
+
+    </div>
+
+</section>
+
+<script>
+
+const form = document.getElementById("loginForm");
+
+form.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    const username = document
+        .getElementById("username")
+        .value.trim().toLowerCase();
+
+    const password = document
+        .getElementById("password")
+        .value.trim();
+
+    if (
+        username === "fadita7le" &&
+        password === "fadihmar"
+    ) {
+
+        document.getElementById("error").textContent = "";
+
+        window.location.hash = "account";
+
+    } else {
+
+        document.getElementById("error").textContent =
+            "Incorrect username or password.";
+
+    }
+
+});
+
+</script>
+
+</body>
+</html>
